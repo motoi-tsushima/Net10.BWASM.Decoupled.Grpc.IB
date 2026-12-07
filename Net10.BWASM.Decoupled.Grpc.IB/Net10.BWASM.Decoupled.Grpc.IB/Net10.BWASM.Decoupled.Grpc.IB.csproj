@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Net10.BWASM.Decoupled.Grpc.IB.Client\Net10.BWASM.Decoupled.Grpc.IB.Client.csproj" />
-    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.5" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.15" />
   </ItemGroup>
 
 </Project>
